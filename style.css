@@ -1,0 +1,46 @@
+/* Custom styles for the calculator */
+body {
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.calculator-button {
+    /* Tailwind classes applied directly in HTML for simplicity, but can be extracted here too */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem; /* p-4 */
+    border-radius: 9999px; /* rounded-full */
+    font-size: 1.5rem; /* text-2xl */
+    font-weight: 600; /* font-semibold */
+    transition: all 0.2s ease-in-out; /* transition-all duration-200 ease-in-out */
+}
+.calculator-button.number {
+    background-color: #e5e7eb; /* bg-gray-200 */
+    color: #1f2937; /* text-gray-800 */
+}
+.calculator-button.number:hover {
+    background-color: #d1d5db; /* hover:bg-gray-300 */
+}
+.calculator-button.operator {
+    background-color: #f97316; /* bg-orange-500 */
+    color: #ffffff; /* text-white */
+}
+.calculator-button.operator:hover {
+    background-color: #ea580c; /* hover:bg-orange-600 */
+}
+.calculator-button.clear {
+    background-color: #9ca3af; /* bg-gray-400 */
+    color: #ffffff; /* text-white */
+}
+.calculator-button.clear:hover {
+    background-color: #6b7280; /* hover:bg-gray-500 */
+}
+.calculator-button.equals {
+    background-color: #3b82f6; /* bg-blue-500 */
+    color: #ffffff; /* text-white */
+    grid-column: span 2; /* col-span-2 */
+}
+.calculator-button.equals:hover {
+    background-color: #2563eb; /* hover:bg-blue-600 */
+}
